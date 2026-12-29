@@ -4,6 +4,10 @@
 
 Shalu AI is a personal AI chat application designed to provide an interactive conversational experience through a clean, responsive web interface. It uses LangChain and Groq to generate AI responses and SQLite to maintain conversation history locally.
 
+## Application Preview
+
+![Shalu AI Main Interface](screenshots/shalu-ai-home.webp)
+
 ## Features
 
 ### AI Chat

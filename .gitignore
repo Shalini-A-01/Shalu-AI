@@ -1,0 +1,24 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Uploaded files
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

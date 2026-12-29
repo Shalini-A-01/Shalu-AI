@@ -74,8 +74,8 @@ AI_Chat_Interface/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd AI_Chat_Interface
+git clone https://github.com/Shalini-A-01/Shalu-AI.git
+cd Shalu-AI
 ```
 
 ### 2. Create a virtual environment

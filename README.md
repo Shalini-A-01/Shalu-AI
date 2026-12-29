@@ -8,6 +8,10 @@ Shalu AI is a personal AI chat application designed to provide an interactive co
 
 ![Shalu AI Main Interface](screenshots/shalu-ai-home.webp)
 
+### AI Conversation
+
+![Shalu AI Conversation](screenshots/shalu-ai-conversation.png)
+
 ## Features
 
 ### AI Chat
